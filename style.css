@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+body {
+    font-family: "Space Mono";
+    color: rgb(231, 9, 9)
+    ;
+    background-image: linear-gradient(to bottom, rgb(8, 8, 240), rgb(122, 6, 122));
+    height: 100vh;
+    text-align: center;
+}
+
+.gaara-img {
+    height: 200px;
+}
+
+.img {
+    height: 500px;
+}
+
+.red-text {
+    color: red;
+}
+
+.blue-text {
+    color:rgb(111, 111, 238)
+}
+
+#borderimg { 
+    border: medium double red;
+    padding: 15px;
+}
+
